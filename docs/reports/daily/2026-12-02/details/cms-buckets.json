@@ -1,7 +1,7 @@
 [
   {
     "cms": "unknown",
-    "count": 165,
+    "count": 163,
     "pages": [
       {
         "service_name": "Apply for a Social Insurance Number",
@@ -510,11 +510,6 @@
       },
       {
         "service_name": "Obtenez le formulaire et renouveler un passeport en personne au Canada",
-        "language": "en",
-        "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/renouvellement-passeport-adulte/soumettre-formulaire-frais/presenter-en-personne.html"
-      },
-      {
-        "service_name": "Obtenez le formulaire et renouveler un passeport en personne au Canada",
         "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/renouvellement-passeport-adulte/soumettre-formulaire-frais/presenter-en-personne.html"
       },
@@ -604,6 +599,11 @@
         "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/renouvellement-passeport-adulte/soumettre-formulaire-frais/presenter-par-poste.html"
       },
       {
+        "service_name": "Obtenez le formulaire et renouveler un passeport par courrier au Canada",
+        "language": "fr",
+        "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/renouvellement-passeport-adulte/soumettre-formulaire-frais/presenter-par-poste.html"
+      },
+      {
         "service_name": "Save Time: Send a Complete Application",
         "language": "en",
         "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/video/save-time-send-complete-application.html"
@@ -622,11 +622,6 @@
         "service_name": "Vidéo : Ce que vous devez savoir avant l’exam de citoyenneté",
         "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html"
-      },
-      {
-        "service_name": "Video 1: Create a GCKey",
-        "language": "en",
-        "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/submit-documents.html"
       },
       {
         "service_name": "Video 1: Create a GCKey",
@@ -716,11 +711,6 @@
       {
         "service_name": "La bonne façon de retirer une tique",
         "language": "en",
-        "canonical_url": "https://www.canada.ca/fr/sante-publique/services/maladies/maladie-lyme/enlever-tiques-et-presenter-fins-analyse.html"
-      },
-      {
-        "service_name": "La bonne façon de retirer une tique",
-        "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/sante-publique/services/maladies/maladie-lyme/enlever-tiques-et-presenter-fins-analyse.html"
       },
       {
@@ -832,7 +822,7 @@
   },
   {
     "cms": "aem",
-    "count": 46,
+    "count": 48,
     "pages": [
       {
         "service_name": "Consumer Price Index",
@@ -1025,9 +1015,9 @@
         "canonical_url": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/08/annonce-de-nouvelles-nominations-diplomatiques1.html"
       },
       {
-        "service_name": "Obtenez le formulaire et renouveler un passeport par courrier au Canada",
-        "language": "fr",
-        "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/renouvellement-passeport-adulte/soumettre-formulaire-frais/presenter-par-poste.html"
+        "service_name": "Obtenez le formulaire et renouveler un passeport en personne au Canada",
+        "language": "en",
+        "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/renouvellement-passeport-adulte/soumettre-formulaire-frais/presenter-en-personne.html"
       },
       {
         "service_name": "Vidéo : Ce que vous devez savoir avant l’exam de citoyenneté",
@@ -1035,6 +1025,11 @@
         "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html"
       },
       {
+        "service_name": "Video 1: Create a GCKey",
+        "language": "en",
+        "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/submit-documents.html"
+      },
+      {
         "service_name": "Vidéo : Ce que vous devez savoir avant l’exam de citoyenneté",
         "language": "en",
         "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/organisation/publications-guides/decouvrir-canada.html"
@@ -1043,6 +1038,11 @@
         "service_name": "Vidéo : Ce que vous devez savoir avant l’exam de citoyenneté",
         "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/organisation/publications-guides/decouvrir-canada.html"
+      },
+      {
+        "service_name": "La bonne façon de retirer une tique",
+        "language": "fr",
+        "canonical_url": "https://www.canada.ca/fr/sante-publique/services/maladies/maladie-lyme/enlever-tiques-et-presenter-fins-analyse.html"
       },
       {
         "service_name": "Immigration and citizenship",
