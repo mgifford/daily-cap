@@ -65,6 +65,11 @@
       },
       {
         "service_name": "IRCC: Apply for permanent residency",
+        "language": "en",
+        "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application.html"
+      },
+      {
+        "service_name": "IRCC: Apply for permanent residency",
         "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande.html"
       },
@@ -485,11 +490,6 @@
       },
       {
         "service_name": "Schedule 1: Application for Temporary Residence (IMM 5257 SCH1)",
-        "language": "en",
-        "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/imm5257-sch1.html"
-      },
-      {
-        "service_name": "Schedule 1: Application for Temporary Residence (IMM 5257 SCH1)",
         "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/immigration-refugees-citizenship/services/application/application-forms-guides/imm5257-sch1.html"
       },
@@ -835,11 +835,6 @@
     "count": 46,
     "pages": [
       {
-        "service_name": "IRCC: Apply for permanent residency",
-        "language": "en",
-        "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application.html"
-      },
-      {
         "service_name": "Consumer Price Index",
         "language": "en",
         "canonical_url": "https://www.statcan.gc.ca/subjects-sujets/cpi-ipc/index-eng.html"
@@ -1028,6 +1023,11 @@
         "service_name": "Annonce de nouvelles nominations diplomatiques",
         "language": "fr",
         "canonical_url": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/08/annonce-de-nouvelles-nominations-diplomatiques1.html"
+      },
+      {
+        "service_name": "Schedule 1: Application for Temporary Residence (IMM 5257 SCH1)",
+        "language": "en",
+        "canonical_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/imm5257-sch1.html"
       },
       {
         "service_name": "Vidéo : Ce que vous devez savoir avant l’exam de citoyenneté",
